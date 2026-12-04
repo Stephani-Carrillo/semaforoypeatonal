@@ -1,10 +1,10 @@
 # Tiny Tapeout project information (Wokwi project)
 project:
-  wokwi_id:     0       # Set this to the ID of your Wokwi project (the number from the project's URL)
-  title:        ""      # Project title
-  author:       ""      # Your name
+  wokwi_id:     482516456650607617      # Set this to the ID of your Wokwi project (the number from the project's URL)
+  title:        "Semafo temporizado con pase peatonal"      # Project title
+  author:       "Stephani Mayte Carrillo Lopez"      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  ""      # One line description of what your project does
+  description:  " Semáforo con temporizador en display de 7 segmentos y botón peatonal que acorta el verde y extiende el rojo con el punto decimal activo."      # One line description of what your project does
   language:     "Wokwi" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz:     0       # Clock frequency in Hz (or 0 if not applicable)
 
@@ -16,7 +16,7 @@ project:
 # This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
 pinout:
   # Inputs
-  ui[0]: ""
+  ui[0]: "i3"
   ui[1]: ""
   ui[2]: ""
   ui[3]: ""
@@ -26,14 +26,14 @@ pinout:
   ui[7]: ""
 
   # Outputs
-  uo[0]: ""
-  uo[1]: ""
-  uo[2]: ""
-  uo[3]: ""
-  uo[4]: ""
-  uo[5]: ""
-  uo[6]: ""
-  uo[7]: ""
+  uo[0]: "O1"
+  uo[1]: "O2"
+  uo[2]: "O3"
+  uo[3]: "O4"
+  uo[4]: "O5"
+  uo[5]: "O6"
+  uo[6]: "O7"
+  uo[7]: "O8"
 
   # Bidirectional pins
   uio[0]: ""
